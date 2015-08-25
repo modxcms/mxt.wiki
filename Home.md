@@ -8,7 +8,7 @@ If we adopt this model, then as per the section on Chunks below, **ANY THEME** p
 ### Resources
 Similarly to Templates, Resources are also PK'd on ID, so a compatible theme will never refer to any Resource by ID. `[[*id]]`, `[[+id]]`, `[[*parent]]`, `[[+parent]]`, `[[++site_start]]` — these are of course fine. 
 
-Significant "parent" or "container" relationships can be made via custom Theme System Settings. Ex. [[++flatso.blog_id]] for the "Blog" Collection ID.
+Significant "parent" or "container" relationships can be made via custom Theme System Settings. Ex. `[[++flatso.blog_id]]` for the "Blog" Collection ID.
 
 ### Chunks
 Chunks will almost certainly be the mainstay of any true theming system in MODX, because they are called by "name". So we can play with the way we name Chunks to make them "themeable". For example, this is the "BaseTemplate" for interchangeable themes:
