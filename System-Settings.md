@@ -1,0 +1,1 @@
+![System Settings](https://github.com/modxcms/themes/blob/master/screenshots/defaul-mxt-settings.jpeg?raw=true)
