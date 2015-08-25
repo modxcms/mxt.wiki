@@ -1,1 +1,1 @@
-![System Settings](https://github.com/modxcms/themes/blob/master/screenshots/defaul-mxt-settings.jpeg?raw=true)
+![System Settings](https://github.com/modxcms/mxt/blob/master/screenshots/defaul-mxt-settings.jpeg?raw=true)
