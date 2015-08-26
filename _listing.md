@@ -7,12 +7,7 @@ The MXT Feature can be called with `[[$mxt.feature_listing_[[++mxt.theme]]]]`
 ```
 [[[[*listing_ids:is=``:then=`-`:else=``]]getResources? 
     &resources=`[[*listing_ids]]`
-    &tpl=`tpl.feature_listing_[[++mxt.theme]]`
-    &sortdir=`ASC`
-]]
-
-[[[[*listing_ids:notempty=`-`:else=``]]getResources? 
-    &parents=`[[*id]]`
+    &parents=`-1`
     &tpl=`tpl.feature_listing_[[++mxt.theme]]`
     &sortdir=`ASC`
 ]]
