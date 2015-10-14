@@ -9,7 +9,7 @@ that contains this:
 ```
 [[[[*carousel_ids:is=``:then=`-`:else=``]]getResources? 
     &resources=`[[*carousel_ids:is=`default`:then=`[[++mxt.default_carousel]]`:else=`[[*carousel_ids]]`]]` 
-    &tpl=`tpl.feature_carousel_[[++theme]]`
+    &tpl=`tpl.feature_carousel_[[++mxt.theme]]`
     &sortdir=`ASC` 
     &tplFirst=`tpl.feature_carousel_first_[[++mxt.theme]]`
     &tplLast=`tpl.feature_carousel_last_[[++mxt.theme]]`
