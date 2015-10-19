@@ -9,7 +9,7 @@ that contains this:
 ```
 [[*slider_ids:notempty=`
   [[!getResources? 
-    &resources=`[[*slider_ids:is=`default`:then=`[[++mxt.default_slider]]`:else=`[[*slider_ids]]`]]` 
+    &parents=`-1` &resources=`[[*slider_ids:is=`default`:then=`[[++mxt.default_slider]]`:else=`[[*slider_ids]]`]]` 
     &tpl=`tpl.feature_slider_[[++theme]]`
     &includeTVs=`1` &processTVs=`1` &tvPrefix=`tv.`
     [[*slider_ids:notempty=`&sortby=`FIELD(modResource.id, [[*slider_ids]] )` &sortdir=`ASC``]]
